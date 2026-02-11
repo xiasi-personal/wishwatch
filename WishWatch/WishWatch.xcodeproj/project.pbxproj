@@ -1,0 +1,466 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		745FAEC62F3C2A2400FEED52 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 745FAEC22F3C2A2400FEED52 /* Assets.xcassets */; };
+		745FAEC72F3C2A2400FEED52 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEB12F3C2A2400FEED52 /* APIService.swift */; };
+		745FAEC82F3C2A2400FEED52 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEB82F3C2A2400FEED52 /* EmptyStateView.swift */; };
+		745FAEC92F3C2A2400FEED52 /* SavingsSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEAE2F3C2A2400FEED52 /* SavingsSummary.swift */; };
+		745FAECA2F3C2A2400FEED52 /* WishRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEBA2F3C2A2400FEED52 /* WishRow.swift */; };
+		745FAECB2F3C2A2400FEED52 /* Deal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEAD2F3C2A2400FEED52 /* Deal.swift */; };
+		745FAECC2F3C2A2400FEED52 /* DealsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEBE2F3C2A2400FEED52 /* DealsView.swift */; };
+		745FAECD2F3C2A2400FEED52 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEB52F3C2A2400FEED52 /* AppViewModel.swift */; };
+		745FAECE2F3C2A2400FEED52 /* WishWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEAB2F3C2A2400FEED52 /* WishWatchApp.swift */; };
+		745FAECF2F3C2A2400FEED52 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEB32F3C2A2400FEED52 /* AppTheme.swift */; };
+		745FAED02F3C2A2400FEED52 /* Wish.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEAF2F3C2A2400FEED52 /* Wish.swift */; };
+		745FAED12F3C2A2400FEED52 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEBD2F3C2A2400FEED52 /* DashboardView.swift */; };
+		745FAED22F3C2A2400FEED52 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEBF2F3C2A2400FEED52 /* MainTabView.swift */; };
+		745FAED32F3C2A2400FEED52 /* WishListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEC02F3C2A2400FEED52 /* WishListView.swift */; };
+		745FAED42F3C2A2400FEED52 /* DealCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEB72F3C2A2400FEED52 /* DealCard.swift */; };
+		745FAED52F3C2A2400FEED52 /* AddWishSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEBC2F3C2A2400FEED52 /* AddWishSheet.swift */; };
+		745FAED62F3C2A2400FEED52 /* SavingsRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745FAEB92F3C2A2400FEED52 /* SavingsRingView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		745FAE712F3C294A00FEED52 /* WishWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WishWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		745FAEAB2F3C2A2400FEED52 /* WishWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishWatchApp.swift; sourceTree = "<group>"; };
+		745FAEAD2F3C2A2400FEED52 /* Deal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deal.swift; sourceTree = "<group>"; };
+		745FAEAE2F3C2A2400FEED52 /* SavingsSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavingsSummary.swift; sourceTree = "<group>"; };
+		745FAEAF2F3C2A2400FEED52 /* Wish.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wish.swift; sourceTree = "<group>"; };
+		745FAEB12F3C2A2400FEED52 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		745FAEB32F3C2A2400FEED52 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		745FAEB52F3C2A2400FEED52 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		745FAEB72F3C2A2400FEED52 /* DealCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealCard.swift; sourceTree = "<group>"; };
+		745FAEB82F3C2A2400FEED52 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		745FAEB92F3C2A2400FEED52 /* SavingsRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavingsRingView.swift; sourceTree = "<group>"; };
+		745FAEBA2F3C2A2400FEED52 /* WishRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishRow.swift; sourceTree = "<group>"; };
+		745FAEBC2F3C2A2400FEED52 /* AddWishSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddWishSheet.swift; sourceTree = "<group>"; };
+		745FAEBD2F3C2A2400FEED52 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		745FAEBE2F3C2A2400FEED52 /* DealsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealsView.swift; sourceTree = "<group>"; };
+		745FAEBF2F3C2A2400FEED52 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		745FAEC02F3C2A2400FEED52 /* WishListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishListView.swift; sourceTree = "<group>"; };
+		745FAEC22F3C2A2400FEED52 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		745FAEC32F3C2A2400FEED52 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		745FAE6E2F3C294A00FEED52 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		745FAE682F3C294A00FEED52 = {
+			isa = PBXGroup;
+			children = (
+				745FAEC42F3C2A2400FEED52 /* WishWatch */,
+				745FAE722F3C294A00FEED52 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		745FAE722F3C294A00FEED52 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				745FAE712F3C294A00FEED52 /* WishWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		745FAEAC2F3C2A2400FEED52 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				745FAEAB2F3C2A2400FEED52 /* WishWatchApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		745FAEB02F3C2A2400FEED52 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				745FAEAD2F3C2A2400FEED52 /* Deal.swift */,
+				745FAEAE2F3C2A2400FEED52 /* SavingsSummary.swift */,
+				745FAEAF2F3C2A2400FEED52 /* Wish.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		745FAEB22F3C2A2400FEED52 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				745FAEB12F3C2A2400FEED52 /* APIService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		745FAEB42F3C2A2400FEED52 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				745FAEB32F3C2A2400FEED52 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		745FAEB62F3C2A2400FEED52 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				745FAEB52F3C2A2400FEED52 /* AppViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		745FAEBB2F3C2A2400FEED52 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				745FAEB72F3C2A2400FEED52 /* DealCard.swift */,
+				745FAEB82F3C2A2400FEED52 /* EmptyStateView.swift */,
+				745FAEB92F3C2A2400FEED52 /* SavingsRingView.swift */,
+				745FAEBA2F3C2A2400FEED52 /* WishRow.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		745FAEC12F3C2A2400FEED52 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				745FAEBB2F3C2A2400FEED52 /* Components */,
+				745FAEBC2F3C2A2400FEED52 /* AddWishSheet.swift */,
+				745FAEBD2F3C2A2400FEED52 /* DashboardView.swift */,
+				745FAEBE2F3C2A2400FEED52 /* DealsView.swift */,
+				745FAEBF2F3C2A2400FEED52 /* MainTabView.swift */,
+				745FAEC02F3C2A2400FEED52 /* WishListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		745FAEC42F3C2A2400FEED52 /* WishWatch */ = {
+			isa = PBXGroup;
+			children = (
+				745FAEAC2F3C2A2400FEED52 /* App */,
+				745FAEB02F3C2A2400FEED52 /* Models */,
+				745FAEB22F3C2A2400FEED52 /* Services */,
+				745FAEB42F3C2A2400FEED52 /* Theme */,
+				745FAEB62F3C2A2400FEED52 /* ViewModels */,
+				745FAEC12F3C2A2400FEED52 /* Views */,
+				745FAEC22F3C2A2400FEED52 /* Assets.xcassets */,
+				745FAEC32F3C2A2400FEED52 /* Info.plist */,
+			);
+			path = WishWatch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		745FAE702F3C294A00FEED52 /* WishWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 745FAE7C2F3C294B00FEED52 /* Build configuration list for PBXNativeTarget "WishWatch" */;
+			buildPhases = (
+				745FAE6D2F3C294A00FEED52 /* Sources */,
+				745FAE6E2F3C294A00FEED52 /* Frameworks */,
+				745FAE6F2F3C294A00FEED52 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WishWatch;
+			packageProductDependencies = (
+			);
+			productName = WishWatch;
+			productReference = 745FAE712F3C294A00FEED52 /* WishWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		745FAE692F3C294A00FEED52 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					745FAE702F3C294A00FEED52 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 745FAE6C2F3C294A00FEED52 /* Build configuration list for PBXProject "WishWatch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 745FAE682F3C294A00FEED52;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 745FAE722F3C294A00FEED52 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				745FAE702F3C294A00FEED52 /* WishWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		745FAE6F2F3C294A00FEED52 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				745FAEC62F3C2A2400FEED52 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		745FAE6D2F3C294A00FEED52 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				745FAEC72F3C2A2400FEED52 /* APIService.swift in Sources */,
+				745FAEC82F3C2A2400FEED52 /* EmptyStateView.swift in Sources */,
+				745FAEC92F3C2A2400FEED52 /* SavingsSummary.swift in Sources */,
+				745FAECA2F3C2A2400FEED52 /* WishRow.swift in Sources */,
+				745FAECB2F3C2A2400FEED52 /* Deal.swift in Sources */,
+				745FAECC2F3C2A2400FEED52 /* DealsView.swift in Sources */,
+				745FAECD2F3C2A2400FEED52 /* AppViewModel.swift in Sources */,
+				745FAECE2F3C2A2400FEED52 /* WishWatchApp.swift in Sources */,
+				745FAECF2F3C2A2400FEED52 /* AppTheme.swift in Sources */,
+				745FAED02F3C2A2400FEED52 /* Wish.swift in Sources */,
+				745FAED12F3C2A2400FEED52 /* DashboardView.swift in Sources */,
+				745FAED22F3C2A2400FEED52 /* MainTabView.swift in Sources */,
+				745FAED32F3C2A2400FEED52 /* WishListView.swift in Sources */,
+				745FAED42F3C2A2400FEED52 /* DealCard.swift in Sources */,
+				745FAED52F3C2A2400FEED52 /* AddWishSheet.swift in Sources */,
+				745FAED62F3C2A2400FEED52 /* SavingsRingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		745FAE7A2F3C294B00FEED52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		745FAE7B2F3C294B00FEED52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		745FAE7D2F3C294B00FEED52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WishWatch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WishWatch;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wishwatch.WishWatch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		745FAE7E2F3C294B00FEED52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WishWatch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WishWatch;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wishwatch.WishWatch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		745FAE6C2F3C294A00FEED52 /* Build configuration list for PBXProject "WishWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				745FAE7A2F3C294B00FEED52 /* Debug */,
+				745FAE7B2F3C294B00FEED52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		745FAE7C2F3C294B00FEED52 /* Build configuration list for PBXNativeTarget "WishWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				745FAE7D2F3C294B00FEED52 /* Debug */,
+				745FAE7E2F3C294B00FEED52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 745FAE692F3C294A00FEED52 /* Project object */;
+}

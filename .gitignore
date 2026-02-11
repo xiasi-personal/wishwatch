@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+backend/.hf_cache/
+
+# Node (if any)
+node_modules/
+
+# Xcode
+WishWatch/WishWatch.xcodeproj/xcuserdata/
+WishWatch/WishWatch.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# macOS
+.DS_Store
